@@ -47,7 +47,7 @@ The original images achieved the best overall detection performance in the repor
 
 ## Authors
 
-- **Ben Attous Nour Eldine**
+- **Ben Attous Nour Eddine**
 - **Ben Amor Salmane**
 
 ## References
